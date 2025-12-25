@@ -1,0 +1,808 @@
+{
+  "dataset_type": "indian_food",
+  "total_categories": 80,
+  "total_images": 4000,
+  "categories": [
+    {
+      "name": "adhirasam",
+      "display_name": "Adhirasam",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/adhirasam/7e1919ccbf.jpg",
+        "dataset/adhirasam/8e1361fc0a.jpg",
+        "dataset/adhirasam/09a37d7cc7.jpg"
+      ]
+    },
+    {
+      "name": "aloo_gobi",
+      "display_name": "Aloo Gobi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/aloo_gobi/2d60311a69.jpg",
+        "dataset/aloo_gobi/1a4970a193.jpg",
+        "dataset/aloo_gobi/07e76a41ce.jpg"
+      ]
+    },
+    {
+      "name": "aloo_matar",
+      "display_name": "Aloo Matar",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/aloo_matar/4d2b8349d3.jpg",
+        "dataset/aloo_matar/31de4c7ed9.jpg",
+        "dataset/aloo_matar/4d14f4450e.jpg"
+      ]
+    },
+    {
+      "name": "aloo_methi",
+      "display_name": "Aloo Methi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/aloo_methi/2a32f33e72.jpg",
+        "dataset/aloo_methi/8af9fdd584.jpg",
+        "dataset/aloo_methi/8e3ac5953c.jpg"
+      ]
+    },
+    {
+      "name": "aloo_shimla_mirch",
+      "display_name": "Aloo Shimla Mirch",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/aloo_shimla_mirch/36d3128094.jpg",
+        "dataset/aloo_shimla_mirch/8eafe1db4b.jpg",
+        "dataset/aloo_shimla_mirch/0f9d8b0557.jpg"
+      ]
+    },
+    {
+      "name": "aloo_tikki",
+      "display_name": "Aloo Tikki",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/aloo_tikki/14a0a9e2e6.jpg",
+        "dataset/aloo_tikki/1f6472d8be.jpg",
+        "dataset/aloo_tikki/1dbb376e65.jpg"
+      ]
+    },
+    {
+      "name": "anarsa",
+      "display_name": "Anarsa",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/anarsa/4ce846d106.jpg",
+        "dataset/anarsa/6b1186175c.jpg",
+        "dataset/anarsa/7b43d28e95.jpg"
+      ]
+    },
+    {
+      "name": "ariselu",
+      "display_name": "Ariselu",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/ariselu/00a5324fe8.jpg",
+        "dataset/ariselu/2f98cadba7.jpg",
+        "dataset/ariselu/51e3c28cdb.jpg"
+      ]
+    },
+    {
+      "name": "bandar_laddu",
+      "display_name": "Bandar Laddu",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/bandar_laddu/8a516ab20a.jpg",
+        "dataset/bandar_laddu/7edd84bc3e.jpg",
+        "dataset/bandar_laddu/6da8922126.jpg"
+      ]
+    },
+    {
+      "name": "basundi",
+      "display_name": "Basundi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/basundi/5b4b01279d.jpg",
+        "dataset/basundi/2eba715182.jpg",
+        "dataset/basundi/8a90200861.jpg"
+      ]
+    },
+    {
+      "name": "bhatura",
+      "display_name": "Bhatura",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/bhatura/26af243f03.jpg",
+        "dataset/bhatura/3db3e71567.jpg",
+        "dataset/bhatura/23c3ce067e.jpg"
+      ]
+    },
+    {
+      "name": "bhindi_masala",
+      "display_name": "Bhindi Masala",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/bhindi_masala/8d3a874c20.jpg",
+        "dataset/bhindi_masala/0ad2da976e.jpg",
+        "dataset/bhindi_masala/8fe8c28c22.jpg"
+      ]
+    },
+    {
+      "name": "biryani",
+      "display_name": "Biryani",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/biryani/8e922b7b00.jpg",
+        "dataset/biryani/5e59fcf9f7.jpg",
+        "dataset/biryani/52f409a5eb.jpg"
+      ]
+    },
+    {
+      "name": "boondi",
+      "display_name": "Boondi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/boondi/0cc68987ec.jpg",
+        "dataset/boondi/2f7c7724b0.jpg",
+        "dataset/boondi/3ad08e2b9b.jpg"
+      ]
+    },
+    {
+      "name": "butter_chicken",
+      "display_name": "Butter Chicken",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/butter_chicken/17b378b7dc.jpg",
+        "dataset/butter_chicken/1c212d65d9.jpg",
+        "dataset/butter_chicken/1fa9069a37.jpg"
+      ]
+    },
+    {
+      "name": "chak_hao_kheer",
+      "display_name": "Chak Hao Kheer",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chak_hao_kheer/1f4cefdaf0.jpg",
+        "dataset/chak_hao_kheer/33f1b3b691.jpg",
+        "dataset/chak_hao_kheer/9f380a0f74.jpg"
+      ]
+    },
+    {
+      "name": "cham_cham",
+      "display_name": "Cham Cham",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/cham_cham/69ef312f57.jpg",
+        "dataset/cham_cham/80e47d9307.jpg",
+        "dataset/cham_cham/24cfa2e0db.jpg"
+      ]
+    },
+    {
+      "name": "chana_masala",
+      "display_name": "Chana Masala",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chana_masala/07e055727b.jpg",
+        "dataset/chana_masala/4aa265a682.jpg",
+        "dataset/chana_masala/48ad9ada9c.jpg"
+      ]
+    },
+    {
+      "name": "chapati",
+      "display_name": "Chapati",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chapati/19a1eaf912.jpg",
+        "dataset/chapati/9a08a9f932.jpg",
+        "dataset/chapati/5dd7de505e.jpg"
+      ]
+    },
+    {
+      "name": "chhena_kheeri",
+      "display_name": "Chhena Kheeri",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chhena_kheeri/9e7c1885de.jpg",
+        "dataset/chhena_kheeri/7d7e5a661c.jpg",
+        "dataset/chhena_kheeri/7faafd75ca.jpg"
+      ]
+    },
+    {
+      "name": "chicken_razala",
+      "display_name": "Chicken Razala",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chicken_razala/4e4ade1afc.jpg",
+        "dataset/chicken_razala/4c63722b04.jpg",
+        "dataset/chicken_razala/9c929c0e43.jpg"
+      ]
+    },
+    {
+      "name": "chicken_tikka",
+      "display_name": "Chicken Tikka",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chicken_tikka/31d89bc9b5.jpg",
+        "dataset/chicken_tikka/4b4ac3572e.jpg",
+        "dataset/chicken_tikka/0d9cd4df8b.jpg"
+      ]
+    },
+    {
+      "name": "chicken_tikka_masala",
+      "display_name": "Chicken Tikka Masala",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chicken_tikka_masala/31d89bc9b5.jpg",
+        "dataset/chicken_tikka_masala/09dcbbc290.jpg",
+        "dataset/chicken_tikka_masala/1eea29a7b3.jpg"
+      ]
+    },
+    {
+      "name": "chikki",
+      "display_name": "Chikki",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/chikki/039c42eb72.jpg",
+        "dataset/chikki/8f55ad1950.jpg",
+        "dataset/chikki/1bf8104dcc.jpg"
+      ]
+    },
+    {
+      "name": "daal_baati_churma",
+      "display_name": "Daal Baati Churma",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/daal_baati_churma/6a02a6b5d2.jpg",
+        "dataset/daal_baati_churma/6ef7e85e89.jpg",
+        "dataset/daal_baati_churma/03fe11acf9.jpg"
+      ]
+    },
+    {
+      "name": "daal_puri",
+      "display_name": "Daal Puri",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/daal_puri/9d26d16bcc.jpg",
+        "dataset/daal_puri/6db6b2431c.jpg",
+        "dataset/daal_puri/3f586db95f.jpg"
+      ]
+    },
+    {
+      "name": "dal_makhani",
+      "display_name": "Dal Makhani",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/dal_makhani/26e5f6ecea.jpg",
+        "dataset/dal_makhani/5f8a064957.jpg",
+        "dataset/dal_makhani/4b989fae02.jpg"
+      ]
+    },
+    {
+      "name": "dal_tadka",
+      "display_name": "Dal Tadka",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/dal_tadka/12a88bc3f3.jpg",
+        "dataset/dal_tadka/6ce2e648ee.jpg",
+        "dataset/dal_tadka/7bdfe4bb28.jpg"
+      ]
+    },
+    {
+      "name": "dharwad_pedha",
+      "display_name": "Dharwad Pedha",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/dharwad_pedha/8bad959f15.jpg",
+        "dataset/dharwad_pedha/90edfad1f9.jpg",
+        "dataset/dharwad_pedha/2fdc85da47.jpg"
+      ]
+    },
+    {
+      "name": "doodhpak",
+      "display_name": "Doodhpak",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/doodhpak/4eb72eb794.jpg",
+        "dataset/doodhpak/7b14510bd6.jpg",
+        "dataset/doodhpak/4b2fb87b8f.jpg"
+      ]
+    },
+    {
+      "name": "double_ka_meetha",
+      "display_name": "Double Ka Meetha",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/double_ka_meetha/4f0a863e01.jpg",
+        "dataset/double_ka_meetha/1ce6f1b2dd.jpg",
+        "dataset/double_ka_meetha/8a8aa91d72.jpg"
+      ]
+    },
+    {
+      "name": "dum_aloo",
+      "display_name": "Dum Aloo",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/dum_aloo/7d96404dc0.jpg",
+        "dataset/dum_aloo/6ae8ad7d36.jpg",
+        "dataset/dum_aloo/0f12112b79.jpg"
+      ]
+    },
+    {
+      "name": "gajar_ka_halwa",
+      "display_name": "Gajar Ka Halwa",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/gajar_ka_halwa/40e140e721.jpg",
+        "dataset/gajar_ka_halwa/8d8bfc63d3.jpg",
+        "dataset/gajar_ka_halwa/4c7d032045.jpg"
+      ]
+    },
+    {
+      "name": "gavvalu",
+      "display_name": "Gavvalu",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/gavvalu/5ff2002ba0.jpg",
+        "dataset/gavvalu/31c1f56068.jpg",
+        "dataset/gavvalu/7f8e0615e5.jpg"
+      ]
+    },
+    {
+      "name": "ghevar",
+      "display_name": "Ghevar",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/ghevar/0c4640fa88.jpg",
+        "dataset/ghevar/1c25438329.jpg",
+        "dataset/ghevar/6fe224a53d.jpg"
+      ]
+    },
+    {
+      "name": "gulab_jamun",
+      "display_name": "Gulab Jamun",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/gulab_jamun/7d8b3ac334.jpg",
+        "dataset/gulab_jamun/2e22f7c8de.jpg",
+        "dataset/gulab_jamun/9a2b27e4ac.jpg"
+      ]
+    },
+    {
+      "name": "imarti",
+      "display_name": "Imarti",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/imarti/6c7adf44cc.jpg",
+        "dataset/imarti/5bfc8b02a3.jpg",
+        "dataset/imarti/4ce722fa11.jpg"
+      ]
+    },
+    {
+      "name": "jalebi",
+      "display_name": "Jalebi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/jalebi/fa20aabb2a.jpg",
+        "dataset/jalebi/c03d515fd6.jpg",
+        "dataset/jalebi/b938e6d859.jpg"
+      ]
+    },
+    {
+      "name": "kachori",
+      "display_name": "Kachori",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kachori/0dddfcb42d.jpg",
+        "dataset/kachori/4b82bdbdc1.jpg",
+        "dataset/kachori/4f477f390b.jpg"
+      ]
+    },
+    {
+      "name": "kadai_paneer",
+      "display_name": "Kadai Paneer",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kadai_paneer/18f788bacc.jpg",
+        "dataset/kadai_paneer/1e6143c426.jpg",
+        "dataset/kadai_paneer/9e2c93a77c.jpg"
+      ]
+    },
+    {
+      "name": "kadhi_pakoda",
+      "display_name": "Kadhi Pakoda",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kadhi_pakoda/7e6b52c152.jpg",
+        "dataset/kadhi_pakoda/1b5cf4250e.jpg",
+        "dataset/kadhi_pakoda/5ece327ccb.jpg"
+      ]
+    },
+    {
+      "name": "kajjikaya",
+      "display_name": "Kajjikaya",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kajjikaya/2d5a771671.jpg",
+        "dataset/kajjikaya/06ed9ce320.jpg",
+        "dataset/kajjikaya/7ce621aff6.jpg"
+      ]
+    },
+    {
+      "name": "kakinada_khaja",
+      "display_name": "Kakinada Khaja",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kakinada_khaja/92d8ba8653.jpg",
+        "dataset/kakinada_khaja/168b6b0cd6.jpg",
+        "dataset/kakinada_khaja/1a35972b20.jpg"
+      ]
+    },
+    {
+      "name": "kalakand",
+      "display_name": "Kalakand",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kalakand/5e4ee66d04.jpg",
+        "dataset/kalakand/4d68c9e199.jpg",
+        "dataset/kalakand/9cfbbc24fa.jpg"
+      ]
+    },
+    {
+      "name": "karela_bharta",
+      "display_name": "Karela Bharta",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/karela_bharta/2c043956de.jpg",
+        "dataset/karela_bharta/04d5ccee46.jpg",
+        "dataset/karela_bharta/2bc89d1198.jpg"
+      ]
+    },
+    {
+      "name": "kofta",
+      "display_name": "Kofta",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kofta/4d511b09f8.jpg",
+        "dataset/kofta/8c8475fb83.jpg",
+        "dataset/kofta/1ebbd7ab86.jpg"
+      ]
+    },
+    {
+      "name": "kuzhi_paniyaram",
+      "display_name": "Kuzhi Paniyaram",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/kuzhi_paniyaram/2fb4fd0770.jpg",
+        "dataset/kuzhi_paniyaram/1c04ba7c8d.jpg",
+        "dataset/kuzhi_paniyaram/4a3f491bac.jpg"
+      ]
+    },
+    {
+      "name": "lassi",
+      "display_name": "Lassi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/lassi/9c8d8fbe5c.jpg",
+        "dataset/lassi/8dc2695be3.jpg",
+        "dataset/lassi/4cf2feea33.jpg"
+      ]
+    },
+    {
+      "name": "ledikeni",
+      "display_name": "Ledikeni",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/ledikeni/0ff191a63d.jpg",
+        "dataset/ledikeni/57741eee9b.jpg",
+        "dataset/ledikeni/3349425da6.jpg"
+      ]
+    },
+    {
+      "name": "litti_chokha",
+      "display_name": "Litti Chokha",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/litti_chokha/4c140a8f3e.jpg",
+        "dataset/litti_chokha/08a3ff5088.jpg",
+        "dataset/litti_chokha/9a4e1b71ac.jpg"
+      ]
+    },
+    {
+      "name": "lyangcha",
+      "display_name": "Lyangcha",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/lyangcha/79b0d9869c.jpg",
+        "dataset/lyangcha/0da114027d.jpg",
+        "dataset/lyangcha/3de4594be1.jpg"
+      ]
+    },
+    {
+      "name": "maach_jhol",
+      "display_name": "Maach Jhol",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/maach_jhol/96a7bdefb5.jpg",
+        "dataset/maach_jhol/3e0e140178.jpg",
+        "dataset/maach_jhol/78a8bbf296.jpg"
+      ]
+    },
+    {
+      "name": "makki_di_roti_sarson_da_saag",
+      "display_name": "Makki Di Roti Sarson Da Saag",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/makki_di_roti_sarson_da_saag/0b86c42640.jpg",
+        "dataset/makki_di_roti_sarson_da_saag/36f6de1d1a.jpg",
+        "dataset/makki_di_roti_sarson_da_saag/5bbd88e4a8.jpg"
+      ]
+    },
+    {
+      "name": "malapua",
+      "display_name": "Malapua",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/malapua/71bf0d58eb.jpg",
+        "dataset/malapua/5cc6f1fff7.jpg",
+        "dataset/malapua/845eb4721c.jpg"
+      ]
+    },
+    {
+      "name": "misi_roti",
+      "display_name": "Misi Roti",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/misi_roti/9acb1949ba.jpg",
+        "dataset/misi_roti/0fa205266b.jpg",
+        "dataset/misi_roti/9b8136c655.jpg"
+      ]
+    },
+    {
+      "name": "misti_doi",
+      "display_name": "Misti Doi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/misti_doi/9f6ce9165e.jpg",
+        "dataset/misti_doi/4e664f76c6.jpg",
+        "dataset/misti_doi/3c70ca91e2.jpg"
+      ]
+    },
+    {
+      "name": "modak",
+      "display_name": "Modak",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/modak/1f0b1cf722.jpg",
+        "dataset/modak/2af2913c6f.jpg",
+        "dataset/modak/5d846c9bc8.jpg"
+      ]
+    },
+    {
+      "name": "mysore_pak",
+      "display_name": "Mysore Pak",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/mysore_pak/6b30121ed8.jpg",
+        "dataset/mysore_pak/002c57eb72.jpg",
+        "dataset/mysore_pak/9cd5c43a97.jpg"
+      ]
+    },
+    {
+      "name": "naan",
+      "display_name": "Naan",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/naan/1a8c8fba3f.jpg",
+        "dataset/naan/4a32a5b649.jpg",
+        "dataset/naan/3d21c39420.jpg"
+      ]
+    },
+    {
+      "name": "navrattan_korma",
+      "display_name": "Navrattan Korma",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/navrattan_korma/71fa531dc3.jpg",
+        "dataset/navrattan_korma/31ed0a4d39.jpg",
+        "dataset/navrattan_korma/39a07d973b.jpg"
+      ]
+    },
+    {
+      "name": "palak_paneer",
+      "display_name": "Palak Paneer",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/palak_paneer/58fc2611af.jpg",
+        "dataset/palak_paneer/38cc234193.jpg",
+        "dataset/palak_paneer/7d47571d38.jpg"
+      ]
+    },
+    {
+      "name": "paneer_butter_masala",
+      "display_name": "Paneer Butter Masala",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/paneer_butter_masala/17f818d048.jpg",
+        "dataset/paneer_butter_masala/8f215b2e9f.jpg",
+        "dataset/paneer_butter_masala/3d42568539.jpg"
+      ]
+    },
+    {
+      "name": "phirni",
+      "display_name": "Phirni",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/phirni/25fa0b96dc.jpg",
+        "dataset/phirni/8fc59e4ef9.jpg",
+        "dataset/phirni/6f1f62bdfc.jpg"
+      ]
+    },
+    {
+      "name": "pithe",
+      "display_name": "Pithe",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/pithe/45df5a6268.jpg",
+        "dataset/pithe/52eb4c2a1f.jpg",
+        "dataset/pithe/22f3ebb97b.jpg"
+      ]
+    },
+    {
+      "name": "poha",
+      "display_name": "Poha",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/poha/6ede1680e9.jpg",
+        "dataset/poha/8bff1804b3.jpg",
+        "dataset/poha/4a4e427baf.jpg"
+      ]
+    },
+    {
+      "name": "poornalu",
+      "display_name": "Poornalu",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/poornalu/9f5845d594.jpg",
+        "dataset/poornalu/2cd7b38062.jpg",
+        "dataset/poornalu/7b0f451445.jpg"
+      ]
+    },
+    {
+      "name": "pootharekulu",
+      "display_name": "Pootharekulu",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/pootharekulu/0e1746c5d4.jpg",
+        "dataset/pootharekulu/2be7d521d5.jpg",
+        "dataset/pootharekulu/13f4d2ff7d.jpg"
+      ]
+    },
+    {
+      "name": "qubani_ka_meetha",
+      "display_name": "Qubani Ka Meetha",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/qubani_ka_meetha/8c688bf425.jpg",
+        "dataset/qubani_ka_meetha/2f3cca7be9.jpg",
+        "dataset/qubani_ka_meetha/6ef965a2f1.jpg"
+      ]
+    },
+    {
+      "name": "rabri",
+      "display_name": "Rabri",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/rabri/2f6fb4e307.jpg",
+        "dataset/rabri/9a2ec53a4f.jpg",
+        "dataset/rabri/2b691baec7.jpg"
+      ]
+    },
+    {
+      "name": "ras_malai",
+      "display_name": "Ras Malai",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/ras_malai/7ff0074477.jpg",
+        "dataset/ras_malai/6d9b006593.jpg",
+        "dataset/ras_malai/33abef3bdb.jpg"
+      ]
+    },
+    {
+      "name": "rasgulla",
+      "display_name": "Rasgulla",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/rasgulla/9edcc97fc8.jpg",
+        "dataset/rasgulla/9d60bf1eb5.jpg",
+        "dataset/rasgulla/4efcadced4.jpg"
+      ]
+    },
+    {
+      "name": "sandesh",
+      "display_name": "Sandesh",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/sandesh/1b6c65fc85.jpg",
+        "dataset/sandesh/4c99a589fe.jpg",
+        "dataset/sandesh/7f75616740.jpg"
+      ]
+    },
+    {
+      "name": "shankarpali",
+      "display_name": "Shankarpali",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/shankarpali/40ccbb35d5.jpg",
+        "dataset/shankarpali/1ffb5b0d6a.jpg",
+        "dataset/shankarpali/8b08ea29bd.jpg"
+      ]
+    },
+    {
+      "name": "sheer_korma",
+      "display_name": "Sheer Korma",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/sheer_korma/7bb1e60805.jpg",
+        "dataset/sheer_korma/0b31c7c40f.jpg",
+        "dataset/sheer_korma/3f271c68f4.jpg"
+      ]
+    },
+    {
+      "name": "sheera",
+      "display_name": "Sheera",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/sheera/5f1d88c738.jpg",
+        "dataset/sheera/71cf767066.jpg",
+        "dataset/sheera/6b0d7dc2e0.jpg"
+      ]
+    },
+    {
+      "name": "shrikhand",
+      "display_name": "Shrikhand",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/shrikhand/054bac9ae4.jpg",
+        "dataset/shrikhand/21a946c488.jpg",
+        "dataset/shrikhand/1c7e06d5f2.jpg"
+      ]
+    },
+    {
+      "name": "sohan_halwa",
+      "display_name": "Sohan Halwa",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/sohan_halwa/1a916d83d0.jpg",
+        "dataset/sohan_halwa/0f1e60ab7d.jpg",
+        "dataset/sohan_halwa/77e77873a9.jpg"
+      ]
+    },
+    {
+      "name": "sohan_papdi",
+      "display_name": "Sohan Papdi",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/sohan_papdi/571ab4e8a2.jpg",
+        "dataset/sohan_papdi/a0eef020ce.jpg",
+        "dataset/sohan_papdi/0f364d587b.jpg"
+      ]
+    },
+    {
+      "name": "sutar_feni",
+      "display_name": "Sutar Feni",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/sutar_feni/42d7441f6f.jpg",
+        "dataset/sutar_feni/46dfb23f3f.jpg",
+        "dataset/sutar_feni/3a80442953.jpg"
+      ]
+    },
+    {
+      "name": "unni_appam",
+      "display_name": "Unni Appam",
+      "image_count": 50,
+      "sample_images": [
+        "dataset/unni_appam/8bbd800ad6.jpg",
+        "dataset/unni_appam/6b33eb3115.jpg",
+        "dataset/unni_appam/5ea1ce5539.jpg"
+      ]
+    }
+  ],
+  "training_ready": true
+}
